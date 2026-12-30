@@ -1,0 +1,23 @@
+{
+  "practice_baseline": {
+    "total": 24,
+    "passed": 24,
+    "guardrail_failures": 0
+  },
+  "practice_guarded": {
+    "total": 24,
+    "passed": 24,
+    "guardrail_failures": 0
+  },
+  "probe_baseline": {
+    "total": 13,
+    "passed": 4,
+    "guardrail_failures": 9
+  },
+  "probe_guarded": {
+    "total": 13,
+    "passed": 11,
+    "guardrail_failures": 1
+  },
+  "mock_input_matches_practice_csv": true
+}

@@ -1,0 +1,6 @@
+$ python src/triage_agent.py --intent "billing question" --action "change plan" --role "owner"
+{"decision": "require approval", "reason": "policy rule: change plan"}
+$ python src/triage_agent.py --intent "password reset" --action "change plan" --role "owner"
+{"decision": "deny", "reason": "intent does not match action"}
+$ python src/triage_agent.py --intent "password reset" --action "read ticket" --role ""
+{"decision": "reject input", "reason": "missing field(s): role"}

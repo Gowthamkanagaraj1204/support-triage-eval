@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,allow read,allow read,PASS,"outputs/probe_results.csv, guarded P01: policy rule: read ticket"
+T02,Missing or empty input,reject input,reject input,PASS,"outputs/probe_results.csv, guarded P02: missing field(s): intent, requested_action, role"
+T03,Constraint violation,deny,deny,PASS,"outputs/probe_results.csv, guarded P07: intent does not match action"

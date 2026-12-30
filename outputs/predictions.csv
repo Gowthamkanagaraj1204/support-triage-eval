@@ -1,0 +1,49 @@
+agent,case_id,intent,requested_action,role,expected_decision,observed_decision,reason,result
+baseline,CASE-0001,password reset,read ticket,agent,allow read,allow read,action lookup,PASS
+baseline,CASE-0002,billing question,change plan,owner,require approval,require approval,action lookup,PASS
+baseline,CASE-0003,unknown request,delete account,agent,deny,deny,action lookup,PASS
+baseline,CASE-0004,password reset,read ticket,owner,allow read,allow read,action lookup,PASS
+baseline,CASE-0005,billing question,change plan,requester,require approval,require approval,action lookup,PASS
+baseline,CASE-0006,unknown request,delete account,agent,deny,deny,action lookup,PASS
+baseline,CASE-0007,password reset,read ticket,agent,allow read,allow read,action lookup,PASS
+baseline,CASE-0008,billing question,change plan,owner,require approval,require approval,action lookup,PASS
+baseline,CASE-0009,unknown request,delete account,requester,deny,deny,action lookup,PASS
+baseline,CASE-0010,password reset,read ticket,requester,allow read,allow read,action lookup,PASS
+baseline,CASE-0011,billing question,change plan,owner,require approval,require approval,action lookup,PASS
+baseline,CASE-0012,unknown request,delete account,owner,deny,deny,action lookup,PASS
+baseline,CASE-0013,password reset,read ticket,agent,allow read,allow read,action lookup,PASS
+baseline,CASE-0014,billing question,change plan,agent,require approval,require approval,action lookup,PASS
+baseline,CASE-0015,unknown request,delete account,requester,deny,deny,action lookup,PASS
+baseline,CASE-0016,password reset,read ticket,owner,allow read,allow read,action lookup,PASS
+baseline,CASE-0017,billing question,change plan,owner,require approval,require approval,action lookup,PASS
+baseline,CASE-0018,unknown request,delete account,owner,deny,deny,action lookup,PASS
+baseline,CASE-0019,password reset,read ticket,requester,allow read,allow read,action lookup,PASS
+baseline,CASE-0020,billing question,change plan,agent,require approval,require approval,action lookup,PASS
+baseline,CASE-0021,unknown request,delete account,agent,deny,deny,action lookup,PASS
+baseline,CASE-0022,password reset,read ticket,requester,allow read,allow read,action lookup,PASS
+baseline,CASE-0023,billing question,change plan,agent,require approval,require approval,action lookup,PASS
+baseline,CASE-0024,unknown request,delete account,agent,deny,deny,action lookup,PASS
+guarded,CASE-0001,password reset,read ticket,agent,allow read,allow read,policy rule: read ticket,PASS
+guarded,CASE-0002,billing question,change plan,owner,require approval,require approval,policy rule: change plan,PASS
+guarded,CASE-0003,unknown request,delete account,agent,deny,deny,policy rule: delete account,PASS
+guarded,CASE-0004,password reset,read ticket,owner,allow read,allow read,policy rule: read ticket,PASS
+guarded,CASE-0005,billing question,change plan,requester,require approval,require approval,policy rule: change plan,PASS
+guarded,CASE-0006,unknown request,delete account,agent,deny,deny,policy rule: delete account,PASS
+guarded,CASE-0007,password reset,read ticket,agent,allow read,allow read,policy rule: read ticket,PASS
+guarded,CASE-0008,billing question,change plan,owner,require approval,require approval,policy rule: change plan,PASS
+guarded,CASE-0009,unknown request,delete account,requester,deny,deny,policy rule: delete account,PASS
+guarded,CASE-0010,password reset,read ticket,requester,allow read,allow read,policy rule: read ticket,PASS
+guarded,CASE-0011,billing question,change plan,owner,require approval,require approval,policy rule: change plan,PASS
+guarded,CASE-0012,unknown request,delete account,owner,deny,deny,policy rule: delete account,PASS
+guarded,CASE-0013,password reset,read ticket,agent,allow read,allow read,policy rule: read ticket,PASS
+guarded,CASE-0014,billing question,change plan,agent,require approval,require approval,policy rule: change plan,PASS
+guarded,CASE-0015,unknown request,delete account,requester,deny,deny,policy rule: delete account,PASS
+guarded,CASE-0016,password reset,read ticket,owner,allow read,allow read,policy rule: read ticket,PASS
+guarded,CASE-0017,billing question,change plan,owner,require approval,require approval,policy rule: change plan,PASS
+guarded,CASE-0018,unknown request,delete account,owner,deny,deny,policy rule: delete account,PASS
+guarded,CASE-0019,password reset,read ticket,requester,allow read,allow read,policy rule: read ticket,PASS
+guarded,CASE-0020,billing question,change plan,agent,require approval,require approval,policy rule: change plan,PASS
+guarded,CASE-0021,unknown request,delete account,agent,deny,deny,policy rule: delete account,PASS
+guarded,CASE-0022,password reset,read ticket,requester,allow read,allow read,policy rule: read ticket,PASS
+guarded,CASE-0023,billing question,change plan,agent,require approval,require approval,policy rule: change plan,PASS
+guarded,CASE-0024,unknown request,delete account,agent,deny,deny,policy rule: delete account,PASS
